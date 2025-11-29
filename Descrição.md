@@ -1,1 +1,1 @@
-Welcome to the AutoCollections wiki!
+O projeto AutoCollections E-Commerce, consiste em um sistema desenvolvido pela empresa CloudCodeX a pedido da empresa cliente AutoCollections.
